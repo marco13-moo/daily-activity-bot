@@ -173,3 +173,4 @@
 - 2026-12-05T01:11:46Z [2/2]: Fixed documentation typos
 - 2026-12-06T20:49:01Z [1/2]: Fixed documentation typos
 - 2026-12-08T10:41:31Z [1/6]: Updated usage documentation
+- 2026-12-08T10:41:31Z [3/6]: Added configuration notes
