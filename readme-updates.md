@@ -176,3 +176,4 @@
 - 2026-12-08T10:41:31Z [2/6]: Added configuration notes
 - 2026-12-08T10:41:31Z [4/6]: Fixed documentation typos
 - 2026-12-09T04:08:43Z [2/5]: Updated reference links
+- 2026-12-09T04:08:43Z [3/5]: Improved example formatting
