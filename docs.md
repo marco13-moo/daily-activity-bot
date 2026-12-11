@@ -177,3 +177,4 @@
 - 2026-12-08T10:41:31Z [6/6]: Refactored comments for clarity
 - 2026-12-10T07:54:00Z [3/5]: Added configuration notes
 - 2026-12-10T07:54:01Z [5/5]: Updated reference links
+- 2026-12-11T14:37:15Z [2/2]: Updated usage documentation
