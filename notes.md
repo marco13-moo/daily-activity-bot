@@ -162,3 +162,4 @@
 - 2026-12-04T00:48:10Z [1/3]: Refactored comments for clarity
 - 2026-12-08T10:41:31Z [5/6]: Refactored comments for clarity
 - 2026-12-10T07:54:00Z [2/5]: Updated usage documentation
+- 2026-12-12T22:11:26Z [3/5]: Updated usage documentation
