@@ -167,3 +167,4 @@
 - 2026-12-07T18:55:30Z [1/1]: Updated reference links
 - 2026-12-09T04:08:43Z [1/5]: Improved heading structure
 - 2026-12-10T07:54:00Z [1/5]: Fixed documentation typos
+- 2026-12-12T22:11:26Z [1/5]: Updated usage documentation
