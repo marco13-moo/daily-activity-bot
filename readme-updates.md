@@ -182,3 +182,4 @@
 - 2026-12-10T07:54:00Z [4/5]: Improved example formatting
 - 2026-12-11T14:37:15Z [1/2]: Improved heading structure
 - 2026-12-12T22:11:26Z [2/5]: Refactored comments for clarity
+- 2026-12-13T04:26:12Z [1/5]: Clarified setup instructions
