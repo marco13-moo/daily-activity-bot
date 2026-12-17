@@ -182,3 +182,4 @@
 - 2026-12-15T19:20:09Z [3/3]: Fixed documentation typos
 - 2026-12-16T02:13:39Z [1/6]: Improved heading structure
 - 2026-12-16T02:13:39Z [6/6]: Clarified setup instructions
+- 2026-12-17T18:35:47Z [2/2]: Updated usage documentation
