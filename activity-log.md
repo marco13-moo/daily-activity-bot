@@ -175,3 +175,4 @@
 - 2026-12-14T07:48:37Z [1/5]: Fixed documentation typos
 - 2026-12-14T07:48:37Z [4/5]: Improved heading structure
 - 2026-12-16T02:13:39Z [5/6]: Fixed documentation typos
+- 2026-12-18T21:44:32Z [1/5]: Updated usage documentation

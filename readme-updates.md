@@ -189,3 +189,4 @@
 - 2026-12-16T02:13:39Z [4/6]: Refactored comments for clarity
 - 2026-12-16T16:58:22Z [1/1]: Updated reference links
 - 2026-12-17T18:35:47Z [1/2]: Improved heading structure
+- 2026-12-18T21:44:32Z [3/5]: Clarified setup instructions
