@@ -193,3 +193,4 @@
 - 2026-12-19T05:09:05Z [3/5]: Updated usage documentation
 - 2026-12-19T05:09:05Z [4/5]: Improved heading structure
 - 2026-12-19T05:09:05Z [5/5]: Clarified setup instructions
+- 2026-12-20T12:21:09Z [2/2]: Refactored comments for clarity
