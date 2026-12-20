@@ -185,3 +185,4 @@
 - 2026-12-17T18:35:47Z [2/2]: Updated usage documentation
 - 2026-12-18T21:44:32Z [4/5]: Clarified setup instructions
 - 2026-12-18T21:44:32Z [5/5]: Added configuration notes
+- 2026-12-20T12:21:09Z [1/2]: Updated reference links
