@@ -188,3 +188,4 @@
 - 2026-12-20T12:21:09Z [1/2]: Updated reference links
 - 2026-12-21T21:10:16Z [1/3]: Improved heading structure
 - 2026-12-21T21:10:16Z [2/3]: Improved heading structure
+- 2026-12-22T00:43:08Z [4/5]: Updated usage documentation
