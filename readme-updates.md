@@ -199,3 +199,4 @@
 - 2026-12-22T00:43:08Z [3/5]: Fixed documentation typos
 - 2026-12-23T06:07:19Z [3/4]: Improved example formatting
 - 2026-12-25T18:48:47Z [1/3]: Improved heading structure
+- 2026-12-28T16:28:47Z [4/5]: Updated usage documentation
