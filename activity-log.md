@@ -179,3 +179,4 @@
 - 2026-12-19T05:09:05Z [2/5]: Improved example formatting
 - 2026-12-25T18:48:47Z [2/3]: Updated usage documentation
 - 2026-12-28T16:28:47Z [2/5]: Added configuration notes
+- 2026-12-28T16:28:47Z [3/5]: Updated reference links
