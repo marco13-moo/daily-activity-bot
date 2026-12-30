@@ -179,3 +179,4 @@
 - 2026-12-27T05:08:24Z [1/1]: Improved example formatting
 - 2026-12-28T16:28:47Z [1/5]: Fixed documentation typos
 - 2026-12-29T20:18:19Z [1/1]: Improved example formatting
+- 2026-12-30T20:01:51Z [2/2]: Updated usage documentation
